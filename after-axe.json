@@ -1,0 +1,3525 @@
+[
+ {
+  "label": "branch2",
+  "width": 375,
+  "height": 812,
+  "screens": {
+   "dashboard": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-dashboard-375.png",
+    "sha": "9280041ed670",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "timer": {
+    "counts": {
+     "color-contrast": 3
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "branch2-timer-375.png",
+    "sha": "fd5b0678bac6",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "timer-select-physics": {
+    "counts": {
+     "color-contrast": 4
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "branch2-timer-select-physics-375.png",
+    "sha": "4879e59c7944",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "Physics"
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start"
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "aicoach": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-aicoach-375.png",
+    "sha": "b2f56f356e97",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🪙 5 Tokens"
+     },
+     {
+      "role": "textbox",
+      "name": "Paste your notes, a textbook paragraph, or just type a topic like 'Photosynthesis' or 'French Revolution causes'..."
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz 2🪙 5 multiple choice"
+     },
+     {
+      "role": "button",
+      "name": "🗂️ Flashcards 2🪙 8 key concepts"
+     },
+     {
+      "role": "button",
+      "name": "📋 Summary 1🪙 Key takeaways"
+     },
+     {
+      "role": "button",
+      "name": "💡 Explain 1🪙 Simple analogy"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot (2🪙)",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "courses": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-courses-375.png",
+    "sha": "e620d7e15246",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "textbox",
+      "name": "Add course"
+     },
+     {
+      "role": "button",
+      "name": "Add course"
+     },
+     {
+      "role": "button",
+      "name": "Remove Physics"
+     },
+     {
+      "role": "button",
+      "name": "Remove Calculus"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "stats": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-stats-375.png",
+    "sha": "650538975054",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "deadlines": {
+    "counts": {
+     "color-contrast": 2
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "branch2-deadlines-375.png",
+    "sha": "85e26aaf87e0",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "add-deadline-sheet": {
+    "counts": {
+     "color-contrast": 3
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📄 HW",
+      "ratio": 2.42,
+      "fg": "#ffffff",
+      "bg": "#06b6d4"
+     }
+    ],
+    "shot": "branch2-add-deadline-sheet-375.png",
+    "sha": "0a6a9cc065d6",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "textbox",
+      "name": "Title *"
+     },
+     {
+      "role": "Date",
+      "name": "Date *"
+     },
+     {
+      "role": "InputTime",
+      "name": "Time"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "General"
+     },
+     {
+      "role": "button",
+      "name": "📄 HW"
+     },
+     {
+      "role": "button",
+      "name": "📝 Exam"
+     },
+     {
+      "role": "button",
+      "name": "💻 Proj"
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz"
+     },
+     {
+      "role": "textbox",
+      "name": "Notes"
+     },
+     {
+      "role": "button",
+      "name": "Cancel"
+     },
+     {
+      "role": "button",
+      "name": "Add Deadline",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Show date picker Show date picker"
+     },
+     {
+      "role": "button",
+      "name": "Show time picker Show time picker"
+     },
+     {
+      "role": "spinbutton",
+      "name": "Month Month",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Day Day",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Year Year",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Hours Hours",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Minutes Minutes",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "AM/PM AM/PM",
+      "value": 0
+     }
+    ]
+   },
+   "sessions": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-sessions-375.png",
+    "sha": "451ac3a747e3",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "skills": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-skills-375.png",
+    "sha": "7d871456df8d",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "leaderboard": {
+    "counts": {
+     "color-contrast": 2
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "This Week",
+      "ratio": 3.74,
+      "fg": "#0d9488",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-leaderboard-375.png",
+    "sha": "42b16b8e1015",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "This Week"
+     },
+     {
+      "role": "button",
+      "name": "All-Time"
+     },
+     {
+      "role": "button",
+      "name": "📤 Share My Rank"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "menu": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-375.png",
+    "sha": "496345b06637",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "false"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-scrolled-to-end": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-scrolled-to-end-375.png",
+    "sha": "57fb17ff0791",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "false"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "more-nav-open": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-more-nav-open-375.png",
+    "sha": "1a7eee3ec79b",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     }
+    ]
+   },
+   "menu-lofi-on": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-lofi-on-375.png",
+    "sha": "cd22fc8d9a4f",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "true"
+     },
+     {
+      "role": "slider",
+      "name": "Volume:",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "Stream:",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-lofi-on-scrolled-to-end": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-lofi-on-scrolled-to-end-375.png",
+    "sha": "989d7a6de3dc",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "true"
+     },
+     {
+      "role": "slider",
+      "name": "Volume:",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "Stream:",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "timer-lofi-on": {
+    "counts": {
+     "color-contrast": 3
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "branch2-timer-lofi-on-375.png",
+    "sha": "8d44cc444f4a",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "Turn off Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "combobox",
+      "name": "Lofi stream",
+      "value": "🎧 Lofi Girl - Study Beats"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   }
+  },
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "blocked": [
+   "www.youtube.com"
+  ],
+  "writes": [
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam"
+  ]
+ },
+ {
+  "label": "branch2",
+  "width": 1280,
+  "height": 800,
+  "screens": {
+   "dashboard": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-dashboard-1280.png",
+    "sha": "14152b8135f3",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     }
+    ]
+   },
+   "timer": {
+    "counts": {
+     "color-contrast": 3
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "branch2-timer-1280.png",
+    "sha": "9ef7bdf9b20a",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     }
+    ]
+   },
+   "timer-select-physics": {
+    "counts": {
+     "color-contrast": 4
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "branch2-timer-select-physics-1280.png",
+    "sha": "358db8a12270",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "Physics"
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start"
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     }
+    ]
+   },
+   "courses": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-courses-1280.png",
+    "sha": "f1fe052fe7bf",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "textbox",
+      "name": "Add course"
+     },
+     {
+      "role": "button",
+      "name": "Add course"
+     },
+     {
+      "role": "button",
+      "name": "Remove Physics"
+     },
+     {
+      "role": "button",
+      "name": "Remove Calculus"
+     }
+    ]
+   },
+   "deadlines": {
+    "counts": {
+     "color-contrast": 2
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "branch2-deadlines-1280.png",
+    "sha": "29fe03e6cc83",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     }
+    ]
+   },
+   "add-deadline-sheet": {
+    "counts": {
+     "color-contrast": 3
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📄 HW",
+      "ratio": 2.42,
+      "fg": "#ffffff",
+      "bg": "#06b6d4"
+     }
+    ],
+    "shot": "branch2-add-deadline-sheet-1280.png",
+    "sha": "9231837c841f",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "textbox",
+      "name": "Title *"
+     },
+     {
+      "role": "Date",
+      "name": "Date *"
+     },
+     {
+      "role": "InputTime",
+      "name": "Time"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "General"
+     },
+     {
+      "role": "button",
+      "name": "📄 HW"
+     },
+     {
+      "role": "button",
+      "name": "📝 Exam"
+     },
+     {
+      "role": "button",
+      "name": "💻 Proj"
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz"
+     },
+     {
+      "role": "textbox",
+      "name": "Notes"
+     },
+     {
+      "role": "button",
+      "name": "Cancel"
+     },
+     {
+      "role": "button",
+      "name": "Add Deadline",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Show date picker Show date picker"
+     },
+     {
+      "role": "button",
+      "name": "Show time picker Show time picker"
+     },
+     {
+      "role": "spinbutton",
+      "name": "Month Month",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Day Day",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Year Year",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Hours Hours",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Minutes Minutes",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "AM/PM AM/PM",
+      "value": 0
+     }
+    ]
+   },
+   "stats": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-stats-1280.png",
+    "sha": "2edbd3a6d039",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     }
+    ]
+   },
+   "sessions": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-sessions-1280.png",
+    "sha": "3a91210b275c",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     }
+    ]
+   },
+   "skills": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-skills-1280.png",
+    "sha": "de2c3b9b62f5",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     }
+    ]
+   },
+   "leaderboard": {
+    "counts": {
+     "color-contrast": 2
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "This Week",
+      "ratio": 3.74,
+      "fg": "#0d9488",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-leaderboard-1280.png",
+    "sha": "84df421d15bd",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "This Week"
+     },
+     {
+      "role": "button",
+      "name": "All-Time"
+     },
+     {
+      "role": "button",
+      "name": "📤 Share My Rank"
+     }
+    ]
+   },
+   "aicoach": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-aicoach-1280.png",
+    "sha": "95ec9b833c96",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🪙 5 Tokens"
+     },
+     {
+      "role": "textbox",
+      "name": "Paste your notes, a textbook paragraph, or just type a topic like 'Photosynthesis' or 'French Revolution causes'..."
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz 2🪙 5 multiple choice"
+     },
+     {
+      "role": "button",
+      "name": "🗂️ Flashcards 2🪙 8 key concepts"
+     },
+     {
+      "role": "button",
+      "name": "📋 Summary 1🪙 Key takeaways"
+     },
+     {
+      "role": "button",
+      "name": "💡 Explain 1🪙 Simple analogy"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot (2🪙)",
+      "disabled": true
+     }
+    ]
+   },
+   "menu": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-1280.png",
+    "sha": "757fe778acff",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "false"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-scrolled-to-end": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-scrolled-to-end-1280.png",
+    "sha": "d5285abff44e",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "false"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-lofi-on": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-lofi-on-1280.png",
+    "sha": "cb5be05da5c5",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "true"
+     },
+     {
+      "role": "slider",
+      "name": "Volume:",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "Stream:",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-lofi-on-scrolled-to-end": {
+    "counts": {
+     "color-contrast": 1
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "branch2-menu-lofi-on-scrolled-to-end-1280.png",
+    "sha": "ae05aec8d021",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "Close"
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": "Email Reminders",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "SMS Reminders",
+      "pressed": "false",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Timer End Sound",
+      "pressed": "true"
+     },
+     {
+      "role": "button",
+      "name": "Tick Sound",
+      "pressed": "false"
+     },
+     {
+      "role": "button",
+      "name": "Enable Lofi",
+      "pressed": "true"
+     },
+     {
+      "role": "slider",
+      "name": "Volume:",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "Stream:",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "Weekly Study Goal:",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "Main Goal:",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "timer-lofi-on": {
+    "counts": {
+     "color-contrast": 3
+    },
+    "names": [],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "branch2-timer-lofi-on-1280.png",
+    "sha": "49b8bb579310",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": "Account menu"
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Turn off Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "Course",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "combobox",
+      "name": "Lofi stream",
+      "value": "🎧 Lofi Girl - Study Beats"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     }
+    ]
+   }
+  },
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "blocked": [
+   "www.youtube.com"
+  ],
+  "writes": [
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam"
+  ]
+ }
+]

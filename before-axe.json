@@ -1,0 +1,4178 @@
+[
+ {
+  "label": "main",
+  "width": 375,
+  "height": 812,
+  "screens": {
+   "dashboard": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-dashboard-375.png",
+    "sha": "9280041ed670",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "timer": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 3,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80.hover\\:opacity-100.p-2",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full bg-white bg-opacity-30 text-white rounded-lg px-4 py-3 mb-6\"><option value=\"\">Select course...</option><option value=\"Physics\">Physics</op"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "main-timer-375.png",
+    "sha": "fd5b0678bac6",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "timer-select-physics": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 4,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80.hover\\:opacity-100.p-2",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full bg-white bg-opacity-30 text-white rounded-lg px-4 py-3 mb-6\"><option value=\"\">Select course...</option><option value=\"Physics\">Physics</op"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "main-timer-select-physics-375.png",
+    "sha": "4879e59c7944",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Physics"
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start"
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "aicoach": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-aicoach-375.png",
+    "sha": "b2f56f356e97",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🪙 5 Tokens"
+     },
+     {
+      "role": "textbox",
+      "name": "Paste your notes, a textbook paragraph, or just type a topic like 'Photosynthesis' or 'French Revolution causes'..."
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz 2🪙 5 multiple choice"
+     },
+     {
+      "role": "button",
+      "name": "🗂️ Flashcards 2🪙 8 key concepts"
+     },
+     {
+      "role": "button",
+      "name": "📋 Summary 1🪙 Key takeaways"
+     },
+     {
+      "role": "button",
+      "name": "💡 Explain 1🪙 Simple analogy"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot (2🪙)",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "courses": {
+    "counts": {
+     "button-name": 4,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-teal-500",
+      "html": "<button class=\"bg-teal-500 text-white px-4 py-2 rounded-lg\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" strok"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.justify-between.bg-opacity-20:nth-child(1) > .text-red-300",
+      "html": "<button class=\"text-red-300\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.justify-between.bg-opacity-20:nth-child(2) > .text-red-300",
+      "html": "<button class=\"text-red-300\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-courses-375.png",
+    "sha": "e620d7e15246",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "textbox",
+      "name": "Add course"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "stats": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-stats-375.png",
+    "sha": "650538975054",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "deadlines": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 2
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "main-deadlines-375.png",
+    "sha": "85e26aaf87e0",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "add-deadline-sheet": {
+    "counts": {
+     "button-name": 2,
+     "color-contrast": 3,
+     "label": 2,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".opacity-75",
+      "html": "<button class=\"text-white opacity-75 hover:opacity-100\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-li"
+     },
+     {
+      "rule": "label",
+      "target": "input[type=\"date\"]",
+      "html": "<input type=\"date\" class=\"w-full bg-white bg-opacity-10 text-white rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-white "
+     },
+     {
+      "rule": "label",
+      "target": "input[type=\"time\"]",
+      "html": "<input type=\"time\" class=\"w-full bg-white bg-opacity-10 text-white rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-white "
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full bg-white bg-opacity-10 text-white rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-white border-opac"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📄 HW",
+      "ratio": 2.42,
+      "fg": "#ffffff",
+      "bg": "#06b6d4"
+     }
+    ],
+    "shot": "main-add-deadline-sheet-375.png",
+    "sha": "0a6a9cc065d6",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Midterm Exam, Essay Due"
+     },
+     {
+      "role": "Date",
+      "name": ""
+     },
+     {
+      "role": "InputTime",
+      "name": ""
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "General"
+     },
+     {
+      "role": "button",
+      "name": "📄 HW"
+     },
+     {
+      "role": "button",
+      "name": "📝 Exam"
+     },
+     {
+      "role": "button",
+      "name": "💻 Proj"
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz"
+     },
+     {
+      "role": "textbox",
+      "name": "Optional notes..."
+     },
+     {
+      "role": "button",
+      "name": "Cancel"
+     },
+     {
+      "role": "button",
+      "name": "Add Deadline",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Show date picker"
+     },
+     {
+      "role": "button",
+      "name": "Show time picker"
+     },
+     {
+      "role": "spinbutton",
+      "name": "Month",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Day",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Year",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Hours",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Minutes",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "AM/PM",
+      "value": 0
+     }
+    ]
+   },
+   "sessions": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-sessions-375.png",
+    "sha": "451ac3a747e3",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "skills": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-skills-375.png",
+    "sha": "7d871456df8d",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "leaderboard": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 2
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "This Week",
+      "ratio": 3.74,
+      "fg": "#0d9488",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-leaderboard-375.png",
+    "sha": "42b16b8e1015",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "This Week"
+     },
+     {
+      "role": "button",
+      "name": "All-Time"
+     },
+     {
+      "role": "button",
+      "name": "📤 Share My Rank"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   },
+   "menu": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "label",
+      "target": ".appearance-none",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-375.png",
+    "sha": "496345b06637",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-scrolled-to-end": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "label",
+      "target": ".appearance-none",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\" style=\"\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-scrolled-to-end-375.png",
+    "sha": "57fb17ff0791",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "more-nav-open": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-more-nav-open-375.png",
+    "sha": "1a7eee3ec79b",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     }
+    ]
+   },
+   "menu-lofi-on": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 2,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(3) > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"100\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"100\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"30\">"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"40\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full px-3 py-2 rounded-lg text-sm\"><option value=\"lofi-girl\">Lofi Girl - Beats to Relax/Study</option><option value=\"chillhop\">ChillHop Music</"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-lofi-on-375.png",
+    "sha": "cd22fc8d9a4f",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-lofi-on-scrolled-to-end": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 2,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(3) > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"100\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"100\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"30\" style=\"\">"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"40\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\" style=\"\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full px-3 py-2 rounded-lg text-sm\"><option value=\"lofi-girl\">Lofi Girl - Beats to Relax/Study</option><option value=\"chillhop\">ChillHop Music</"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-lofi-on-scrolled-to-end-375.png",
+    "sha": "989d7a6de3dc",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "timer-lofi-on": {
+    "counts": {
+     "button-name": 2,
+     "color-contrast": 3,
+     "select-name": 2
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80.hover\\:opacity-100.p-2",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".opacity-75.hover\\:opacity-100",
+      "html": "<button class=\"text-white opacity-75 hover:opacity-100\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-li"
+     },
+     {
+      "rule": "select-name",
+      "target": ".mt-3 > select",
+      "html": "<select class=\"bg-white bg-opacity-20 text-white px-4 py-2 rounded-lg text-sm\">"
+     },
+     {
+      "rule": "select-name",
+      "target": ".p-6 > select",
+      "html": "<select class=\"w-full bg-white bg-opacity-30 text-white rounded-lg px-4 py-3 mb-6\"><option value=\"\">Select course...</option><option value=\"Physics\">Physics</op"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "main-timer-lofi-on-375.png",
+    "sha": "8d44cc444f4a",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "button",
+      "name": "🏠 Home"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "🎧 Lofi Girl - Study Beats"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     },
+     {
+      "role": "button",
+      "name": "☰ More"
+     }
+    ]
+   }
+  },
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "blocked": [
+   "www.youtube.com"
+  ],
+  "writes": [
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam"
+  ]
+ },
+ {
+  "label": "main",
+  "width": 1280,
+  "height": 800,
+  "screens": {
+   "dashboard": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-dashboard-1280.png",
+    "sha": "14152b8135f3",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     }
+    ]
+   },
+   "timer": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 3,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80.hover\\:opacity-100.p-2",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full bg-white bg-opacity-30 text-white rounded-lg px-4 py-3 mb-6\"><option value=\"\">Select course...</option><option value=\"Physics\">Physics</op"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "main-timer-1280.png",
+    "sha": "9ef7bdf9b20a",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     }
+    ]
+   },
+   "timer-select-physics": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 4,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80.hover\\:opacity-100.p-2",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full bg-white bg-opacity-30 text-white rounded-lg px-4 py-3 mb-6\"><option value=\"\">Select course...</option><option value=\"Physics\">Physics</op"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "main-timer-select-physics-1280.png",
+    "sha": "358db8a12270",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Physics"
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start"
+     },
+     {
+      "role": "button",
+      "name": "🎵 Enable Lofi Music"
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     }
+    ]
+   },
+   "courses": {
+    "counts": {
+     "button-name": 4,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-teal-500",
+      "html": "<button class=\"bg-teal-500 text-white px-4 py-2 rounded-lg\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" strok"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.justify-between.bg-opacity-20:nth-child(1) > .text-red-300",
+      "html": "<button class=\"text-red-300\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.justify-between.bg-opacity-20:nth-child(2) > .text-red-300",
+      "html": "<button class=\"text-red-300\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-courses-1280.png",
+    "sha": "f1fe052fe7bf",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "textbox",
+      "name": "Add course"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     }
+    ]
+   },
+   "deadlines": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 2
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     }
+    ],
+    "shot": "main-deadlines-1280.png",
+    "sha": "29fe03e6cc83",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     }
+    ]
+   },
+   "add-deadline-sheet": {
+    "counts": {
+     "button-name": 2,
+     "color-contrast": 3,
+     "label": 2,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".opacity-75",
+      "html": "<button class=\"text-white opacity-75 hover:opacity-100\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-li"
+     },
+     {
+      "rule": "label",
+      "target": "input[type=\"date\"]",
+      "html": "<input type=\"date\" class=\"w-full bg-white bg-opacity-10 text-white rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-white "
+     },
+     {
+      "rule": "label",
+      "target": "input[type=\"time\"]",
+      "html": "<input type=\"time\" class=\"w-full bg-white bg-opacity-10 text-white rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-white "
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full bg-white bg-opacity-10 text-white rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-400 border border-white border-opac"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "+ Add",
+      "ratio": 2.48,
+      "fg": "#ffffff",
+      "bg": "#14b8a6"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📄 HW",
+      "ratio": 2.42,
+      "fg": "#ffffff",
+      "bg": "#06b6d4"
+     }
+    ],
+    "shot": "main-add-deadline-sheet-1280.png",
+    "sha": "9231837c841f",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "+ Add"
+     },
+     {
+      "role": "button",
+      "name": "✕ Remove"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Midterm Exam, Essay Due"
+     },
+     {
+      "role": "Date",
+      "name": ""
+     },
+     {
+      "role": "InputTime",
+      "name": ""
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "General"
+     },
+     {
+      "role": "button",
+      "name": "📄 HW"
+     },
+     {
+      "role": "button",
+      "name": "📝 Exam"
+     },
+     {
+      "role": "button",
+      "name": "💻 Proj"
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz"
+     },
+     {
+      "role": "textbox",
+      "name": "Optional notes..."
+     },
+     {
+      "role": "button",
+      "name": "Cancel"
+     },
+     {
+      "role": "button",
+      "name": "Add Deadline",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "Show date picker"
+     },
+     {
+      "role": "button",
+      "name": "Show time picker"
+     },
+     {
+      "role": "spinbutton",
+      "name": "Month",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Day",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Year",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Hours",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "Minutes",
+      "value": 0
+     },
+     {
+      "role": "spinbutton",
+      "name": "AM/PM",
+      "value": 0
+     }
+    ]
+   },
+   "stats": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-stats-1280.png",
+    "sha": "2edbd3a6d039",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     },
+     {
+      "role": "button",
+      "name": "Unlock with Pro"
+     }
+    ]
+   },
+   "sessions": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-sessions-1280.png",
+    "sha": "3a91210b275c",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     }
+    ]
+   },
+   "skills": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-skills-1280.png",
+    "sha": "de2c3b9b62f5",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     }
+    ]
+   },
+   "leaderboard": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 2
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "This Week",
+      "ratio": 3.74,
+      "fg": "#0d9488",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-leaderboard-1280.png",
+    "sha": "84df421d15bd",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "This Week"
+     },
+     {
+      "role": "button",
+      "name": "All-Time"
+     },
+     {
+      "role": "button",
+      "name": "📤 Share My Rank"
+     }
+    ]
+   },
+   "aicoach": {
+    "counts": {
+     "button-name": 1,
+     "color-contrast": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-aicoach-1280.png",
+    "sha": "95ec9b833c96",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🪙 5 Tokens"
+     },
+     {
+      "role": "textbox",
+      "name": "Paste your notes, a textbook paragraph, or just type a topic like 'Photosynthesis' or 'French Revolution causes'..."
+     },
+     {
+      "role": "button",
+      "name": "❓ Quiz 2🪙 5 multiple choice"
+     },
+     {
+      "role": "button",
+      "name": "🗂️ Flashcards 2🪙 8 key concepts"
+     },
+     {
+      "role": "button",
+      "name": "📋 Summary 1🪙 Key takeaways"
+     },
+     {
+      "role": "button",
+      "name": "💡 Explain 1🪙 Simple analogy"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot (2🪙)",
+      "disabled": true
+     }
+    ]
+   },
+   "menu": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "label",
+      "target": ".appearance-none",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-1280.png",
+    "sha": "757fe778acff",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-scrolled-to-end": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "label",
+      "target": ".appearance-none",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\" style=\"\">"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-scrolled-to-end-1280.png",
+    "sha": "d5285abff44e",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-lofi-on": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 2,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(3) > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"100\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"100\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"30\">"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"40\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\" style=\"\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full px-3 py-2 rounded-lg text-sm\"><option value=\"lofi-girl\">Lofi Girl - Beats to Relax/Study</option><option value=\"chillhop\">ChillHop Music</"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-lofi-on-1280.png",
+    "sha": "cb5be05da5c5",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "menu-lofi-on-scrolled-to-end": {
+    "counts": {
+     "button-name": 7,
+     "color-contrast": 1,
+     "label": 2,
+     "select-name": 1
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".hover\\:text-cyan-200",
+      "html": "<button class=\"text-white hover:text-cyan-200\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"r"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(2) > .space-y-3 > .bg-opacity-10.p-3.justify-between:nth-child(1) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".cursor-not-allowed",
+      "html": "<button disabled=\"\" class=\"relative w-12 h-6 rounded-full bg-white bg-opacity-30 cursor-not-allowed\"><div class=\"absolute top-1 left-1 w-4 h-4 bg-white rounded-"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(3) > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".bg-opacity-10.p-3.justify-between:nth-child(4) > .w-12.transition-colors.h-6",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-white bg-opacity-30\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-tran"
+     },
+     {
+      "rule": "button-name",
+      "target": ".p-4.bg-opacity-20.rounded-xl:nth-child(3) > .space-y-3 > .bg-opacity-10.p-3.justify-between > .bg-green-400.w-12.transition-colors",
+      "html": "<button class=\"relative w-12 h-6 rounded-full transition-colors bg-green-400\"><div class=\"absolute top-1 w-4 h-4 bg-white rounded-full transition-transform tran"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"100\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"100\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"30\" style=\"\">"
+     },
+     {
+      "rule": "label",
+      "target": "input[max=\"40\"]",
+      "html": "<input type=\"range\" min=\"0\" max=\"40\" class=\"flex-1 h-2 bg-white bg-opacity-30 rounded-lg appearance-none cursor-pointer\" value=\"10\" style=\"\">"
+     },
+     {
+      "rule": "select-name",
+      "target": "select",
+      "html": "<select class=\"w-full px-3 py-2 rounded-lg text-sm\"><option value=\"lofi-girl\">Lofi Girl - Beats to Relax/Study</option><option value=\"chillhop\">ChillHop Music</"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     }
+    ],
+    "shot": "main-menu-lofi-on-scrolled-to-end-1280.png",
+    "sha": "ae05aec8d021",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Turn your notes into a quiz Paste notes or a topic → instant quiz, flashcards, summary or explanation · 5 🪙 left →"
+     },
+     {
+      "role": "button",
+      "name": "Study"
+     },
+     {
+      "role": "button",
+      "name": "🤖 LearnBot"
+     },
+     {
+      "role": "button",
+      "name": "Courses"
+     },
+     {
+      "role": "button",
+      "name": "Feedback →"
+     },
+     {
+      "role": "button",
+      "name": "View All →"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "Edit Profile"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 30
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Lofi Girl - Beats to Relax/Study"
+     },
+     {
+      "role": "slider",
+      "name": "",
+      "value": 10
+     },
+     {
+      "role": "textbox",
+      "name": "e.g., Pass my finals",
+      "value": "Pass my finals"
+     },
+     {
+      "role": "button",
+      "name": "Upgrade - $5 Lifetime"
+     },
+     {
+      "role": "button",
+      "name": "Customize Appearance"
+     },
+     {
+      "role": "button",
+      "name": "Send Feedback"
+     },
+     {
+      "role": "button",
+      "name": "Log Out"
+     }
+    ]
+   },
+   "timer-lofi-on": {
+    "counts": {
+     "button-name": 2,
+     "color-contrast": 3,
+     "select-name": 2
+    },
+    "names": [
+     {
+      "rule": "button-name",
+      "target": ".opacity-80.hover\\:opacity-100.p-2",
+      "html": "<button class=\"text-white opacity-80 hover:opacity-100 p-2\">"
+     },
+     {
+      "rule": "button-name",
+      "target": ".opacity-75.hover\\:opacity-100",
+      "html": "<button class=\"text-white opacity-75 hover:opacity-100\"><svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-li"
+     },
+     {
+      "rule": "select-name",
+      "target": ".mt-3 > select",
+      "html": "<select class=\"bg-white bg-opacity-20 text-white px-4 py-2 rounded-lg text-sm\">"
+     },
+     {
+      "rule": "select-name",
+      "target": ".p-6 > select",
+      "html": "<select class=\"w-full bg-white bg-opacity-30 text-white rounded-lg px-4 py-3 mb-6\"><option value=\"\">Select course...</option><option value=\"Physics\">Physics</op"
+     }
+    ],
+    "others": [
+     {
+      "rule": "color-contrast",
+      "text": "Upgrade →",
+      "ratio": 3.18,
+      "fg": "#d97706",
+      "bg": "#ffffff"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "📚 Pomodoro",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     },
+     {
+      "rule": "color-contrast",
+      "text": "25m",
+      "ratio": 3.74,
+      "fg": "#ffffff",
+      "bg": "#0d9488"
+     }
+    ],
+    "shot": "main-timer-lofi-on-1280.png",
+    "sha": "49b8bb579310",
+    "ax": [
+     {
+      "role": "button",
+      "name": "🪙 5"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📊 Dashboard"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Timer"
+     },
+     {
+      "role": "button",
+      "name": "📚 Courses"
+     },
+     {
+      "role": "button",
+      "name": "📅 Deadlines"
+     },
+     {
+      "role": "button",
+      "name": "📈 Stats"
+     },
+     {
+      "role": "button",
+      "name": "🕐 Sessions"
+     },
+     {
+      "role": "button",
+      "name": "⚔️ Skills"
+     },
+     {
+      "role": "button",
+      "name": "🏆 Ranks"
+     },
+     {
+      "role": "button",
+      "name": "🤖 Ask LearnBot"
+     },
+     {
+      "role": "button",
+      "name": ""
+     },
+     {
+      "role": "button",
+      "name": "📚 Pomodoro"
+     },
+     {
+      "role": "button",
+      "name": "⏱️ Free Mode"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "Select course..."
+     },
+     {
+      "role": "button",
+      "name": "5m"
+     },
+     {
+      "role": "button",
+      "name": "15m"
+     },
+     {
+      "role": "button",
+      "name": "25m"
+     },
+     {
+      "role": "button",
+      "name": "45m"
+     },
+     {
+      "role": "button",
+      "name": "60m"
+     },
+     {
+      "role": "button",
+      "name": "Start",
+      "disabled": true
+     },
+     {
+      "role": "button",
+      "name": "🎮 Take a Break!"
+     },
+     {
+      "role": "combobox",
+      "name": "",
+      "value": "🎧 Lofi Girl - Study Beats"
+     },
+     {
+      "role": "textbox",
+      "name": "📝 What's your goal for this session? (optional)"
+     },
+     {
+      "role": "checkbox",
+      "name": "🔔 Completion Sound",
+      "checked": "true"
+     },
+     {
+      "role": "checkbox",
+      "name": "🎵 Tick Sound",
+      "checked": "false"
+     }
+    ]
+   }
+  },
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "blocked": [
+   "www.youtube.com"
+  ],
+  "writes": [
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam",
+   "set users/fake-uid-sam"
+  ]
+ }
+]

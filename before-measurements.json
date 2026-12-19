@@ -1,0 +1,4070 @@
+[
+ {
+  "label": "main",
+  "tag": "375x667",
+  "width": 375,
+  "height": 667,
+  "safeBottom": 0,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 667,
+   "visual": {
+    "top": 0,
+    "height": 667
+   },
+   "scrollY": 0,
+   "overlay": {
+    "top": 0,
+    "bottom": 667,
+    "height": 667,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 667,
+    "clientHeight": 667
+   },
+   "panel": {
+    "top": 41.5,
+    "bottom": 625.5,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": 66.5,
+    "bottom": 94.5,
+    "height": 28,
+    "onScreen": true
+   },
+   "close": {
+    "top": 68.5,
+    "bottom": 92.5,
+    "height": 24,
+    "onScreen": true
+   },
+   "title": {
+    "top": 138.5,
+    "bottom": 188.5,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 552.5,
+    "bottom": 600.5,
+    "height": 48,
+    "onScreen": true
+   },
+   "save": {
+    "top": 552.5,
+    "bottom": 600.5,
+    "height": 48,
+    "onScreen": true,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-375x667.png",
+   "sha": "f35fb899e8b5"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "wheel": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "atTop": {
+    "innerHeight": 667,
+    "visual": {
+     "top": 0,
+     "height": 667
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 667,
+     "height": 667,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 667,
+     "clientHeight": 667
+    },
+    "panel": {
+     "top": 41.5,
+     "bottom": 625.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 66.5,
+     "bottom": 94.5,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 68.5,
+     "bottom": 92.5,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 138.5,
+     "bottom": 188.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 667,
+    "visual": {
+     "top": 0,
+     "height": 667
+    },
+    "scrollY": 121,
+    "overlay": {
+     "top": 0,
+     "bottom": 667,
+     "height": 667,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 667,
+     "clientHeight": 667
+    },
+    "panel": {
+     "top": 41.5,
+     "bottom": 625.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 66.5,
+     "bottom": 94.5,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 68.5,
+     "bottom": 92.5,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 138.5,
+     "bottom": 188.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "afterUp": {
+    "innerHeight": 667,
+    "visual": {
+     "top": 0,
+     "height": 667
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 667,
+     "height": 667,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 667,
+     "clientHeight": 667
+    },
+    "panel": {
+     "top": 41.5,
+     "bottom": 625.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 66.5,
+     "bottom": 94.5,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 68.5,
+     "bottom": 92.5,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 138.5,
+     "bottom": 188.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 667,
+    "visual": {
+     "top": 0,
+     "height": 667
+    },
+    "scrollY": 121,
+    "overlay": {
+     "top": 0,
+     "bottom": 667,
+     "height": 667,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 667,
+     "clientHeight": 667
+    },
+    "panel": {
+     "top": 41.5,
+     "bottom": 625.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 66.5,
+     "bottom": 94.5,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 68.5,
+     "bottom": 92.5,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 138.5,
+     "bottom": 188.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 552.5,
+     "bottom": 600.5,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": 68.5,
+     "bottom": 92.5,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 138.5,
+     "bottom": 188.5,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 228.5,
+     "bottom": 280.5,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 228.5,
+     "bottom": 280.5,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 320.5,
+     "bottom": 366.5,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 406.5,
+     "bottom": 438.5,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 406.5,
+     "bottom": 438.5,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 406.5,
+     "bottom": 438.5,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 406.5,
+     "bottom": 438.5,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 478.5,
+     "bottom": 528.5,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 552.5,
+     "bottom": 600.5,
+     "onScreen": true
+    },
+    {
+     "what": "Add Deadline",
+     "top": 552.5,
+     "bottom": 600.5,
+     "onScreen": true
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": true
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-375x667.png",
+   "sha": "050f59236dc3"
+  },
+  "save": {
+   "onScreen": true,
+   "disabled": false,
+   "sheetClosed": true,
+   "listed": 1
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 667,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 667,
+   "lastControlBottomAfterScroll": 643,
+   "innerHeight": 667
+  },
+  "editProfile": {
+   "top": 33.3,
+   "bottom": 633.6,
+   "height": 600.3,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 600,
+   "saveAfterScroll": {
+    "top": 553.3,
+    "bottom": 601.3
+   },
+   "innerHeight": 667
+  },
+  "blocked": [],
+  "writes": 12
+ },
+ {
+  "label": "main",
+  "tag": "375x516-kbd-inset34",
+  "width": 375,
+  "height": 516,
+  "safeBottom": 34,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 516,
+   "visual": {
+    "top": 0,
+    "height": 516
+   },
+   "scrollY": 178,
+   "overlay": {
+    "top": 0,
+    "bottom": 516,
+    "height": 516,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 550,
+    "clientHeight": 516
+   },
+   "panel": {
+    "top": -34,
+    "bottom": 550,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": -9,
+    "bottom": 19,
+    "height": 28,
+    "onScreen": false
+   },
+   "close": {
+    "top": -7,
+    "bottom": 17,
+    "height": 24,
+    "onScreen": false
+   },
+   "title": {
+    "top": 63,
+    "bottom": 113,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 477,
+    "bottom": 525,
+    "height": 48,
+    "onScreen": false
+   },
+   "save": {
+    "top": 477,
+    "bottom": 525,
+    "height": 48,
+    "onScreen": false,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-375x516-kbd-inset34.png",
+   "sha": "c86e33934b5e"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-375x516-kbd-inset34.png",
+   "sha": "b42011dbbab7"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-375x516-kbd-inset34.png",
+   "sha": "62b8b199c92a"
+  },
+  "wheel": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "atTop": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 272,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "afterUp": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 272,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": -7,
+     "bottom": 17,
+     "onScreen": false
+    },
+    {
+     "what": "input text",
+     "top": 63,
+     "bottom": 113,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 153,
+     "bottom": 205,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 153,
+     "bottom": 205,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 245,
+     "bottom": 291,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 403,
+     "bottom": 453,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 477,
+     "bottom": 525,
+     "onScreen": false
+    },
+    {
+     "what": "Add Deadline",
+     "top": 477,
+     "bottom": 525,
+     "onScreen": false
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": false
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-375x516-kbd-inset34.png",
+   "sha": "fd39da6422a9"
+  },
+  "save": {
+   "onScreen": false,
+   "disabled": false
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 516,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 516,
+   "lastControlBottomAfterScroll": 492,
+   "innerHeight": 516
+  },
+  "editProfile": {
+   "top": 25.8,
+   "bottom": 490.2,
+   "height": 464.4,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 464,
+   "saveAfterScroll": {
+    "top": 409.8,
+    "bottom": 457.8
+   },
+   "innerHeight": 516
+  },
+  "blocked": [],
+  "writes": 11
+ },
+ {
+  "label": "main",
+  "tag": "393x516-kbd-inset34",
+  "width": 393,
+  "height": 516,
+  "safeBottom": 34,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 516,
+   "visual": {
+    "top": 0,
+    "height": 516
+   },
+   "scrollY": 178,
+   "overlay": {
+    "top": 0,
+    "bottom": 516,
+    "height": 516,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 550,
+    "clientHeight": 516
+   },
+   "panel": {
+    "top": -34,
+    "bottom": 550,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": -9,
+    "bottom": 19,
+    "height": 28,
+    "onScreen": false
+   },
+   "close": {
+    "top": -7,
+    "bottom": 17,
+    "height": 24,
+    "onScreen": false
+   },
+   "title": {
+    "top": 63,
+    "bottom": 113,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 477,
+    "bottom": 525,
+    "height": 48,
+    "onScreen": false
+   },
+   "save": {
+    "top": 477,
+    "bottom": 525,
+    "height": 48,
+    "onScreen": false,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-393x516-kbd-inset34.png",
+   "sha": "afb5ba5ee822"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-393x516-kbd-inset34.png",
+   "sha": "a82decf32ff2"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-393x516-kbd-inset34.png",
+   "sha": "72d34f26ad72"
+  },
+  "wheel": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "atTop": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 272,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "afterUp": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 272,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": -7,
+     "bottom": 17,
+     "onScreen": false
+    },
+    {
+     "what": "input text",
+     "top": 63,
+     "bottom": 113,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 153,
+     "bottom": 205,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 153,
+     "bottom": 205,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 245,
+     "bottom": 291,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 403,
+     "bottom": 453,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 477,
+     "bottom": 525,
+     "onScreen": false
+    },
+    {
+     "what": "Add Deadline",
+     "top": 477,
+     "bottom": 525,
+     "onScreen": false
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": false
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-393x516-kbd-inset34.png",
+   "sha": "860a86e1f4d1"
+  },
+  "save": {
+   "onScreen": false,
+   "disabled": false
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 516,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 516,
+   "lastControlBottomAfterScroll": 492,
+   "innerHeight": 516
+  },
+  "editProfile": {
+   "top": 25.8,
+   "bottom": 490.2,
+   "height": 464.4,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 464,
+   "saveAfterScroll": {
+    "top": 409.8,
+    "bottom": 457.8
+   },
+   "innerHeight": 516
+  },
+  "blocked": [],
+  "writes": 11
+ },
+ {
+  "label": "main",
+  "tag": "393x516-kbd",
+  "width": 393,
+  "height": 516,
+  "safeBottom": 0,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 516,
+   "visual": {
+    "top": 0,
+    "height": 516
+   },
+   "scrollY": 0,
+   "overlay": {
+    "top": 0,
+    "bottom": 516,
+    "height": 516,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 550,
+    "clientHeight": 516
+   },
+   "panel": {
+    "top": -34,
+    "bottom": 550,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": -9,
+    "bottom": 19,
+    "height": 28,
+    "onScreen": false
+   },
+   "close": {
+    "top": -7,
+    "bottom": 17,
+    "height": 24,
+    "onScreen": false
+   },
+   "title": {
+    "top": 63,
+    "bottom": 113,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 477,
+    "bottom": 525,
+    "height": 48,
+    "onScreen": false
+   },
+   "save": {
+    "top": 477,
+    "bottom": 525,
+    "height": 48,
+    "onScreen": false,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-393x516-kbd.png",
+   "sha": "854f9edfb981"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-393x516-kbd.png",
+   "sha": "bf087c685696"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-393x516-kbd.png",
+   "sha": "71d5548d0032"
+  },
+  "wheel": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "atTop": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 272,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "afterUp": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 516,
+    "visual": {
+     "top": 0,
+     "height": 516
+    },
+    "scrollY": 272,
+    "overlay": {
+     "top": 0,
+     "bottom": 516,
+     "height": 516,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 550,
+     "clientHeight": 516
+    },
+    "panel": {
+     "top": -34,
+     "bottom": 550,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -9,
+     "bottom": 19,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -7,
+     "bottom": 17,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 63,
+     "bottom": 113,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 477,
+     "bottom": 525,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": -7,
+     "bottom": 17,
+     "onScreen": false
+    },
+    {
+     "what": "input text",
+     "top": 63,
+     "bottom": 113,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 153,
+     "bottom": 205,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 153,
+     "bottom": 205,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 245,
+     "bottom": 291,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 331,
+     "bottom": 363,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 403,
+     "bottom": 453,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 477,
+     "bottom": 525,
+     "onScreen": false
+    },
+    {
+     "what": "Add Deadline",
+     "top": 477,
+     "bottom": 525,
+     "onScreen": false
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": false
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-393x516-kbd.png",
+   "sha": "2b09b8a4c481"
+  },
+  "save": {
+   "onScreen": false,
+   "disabled": false
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 516,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 516,
+   "lastControlBottomAfterScroll": 492,
+   "innerHeight": 516
+  },
+  "editProfile": {
+   "top": 25.8,
+   "bottom": 490.2,
+   "height": 464.4,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 464,
+   "saveAfterScroll": {
+    "top": 409.8,
+    "bottom": 457.8
+   },
+   "innerHeight": 516
+  },
+  "blocked": [],
+  "writes": 11
+ },
+ {
+  "label": "main",
+  "tag": "393x450-kbd-inset34",
+  "width": 393,
+  "height": 450,
+  "safeBottom": 34,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 450,
+   "visual": {
+    "top": 0,
+    "height": 450
+   },
+   "scrollY": 211,
+   "overlay": {
+    "top": 0,
+    "bottom": 450,
+    "height": 450,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 517,
+    "clientHeight": 450
+   },
+   "panel": {
+    "top": -67,
+    "bottom": 517,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": -42,
+    "bottom": -14,
+    "height": 28,
+    "onScreen": false
+   },
+   "close": {
+    "top": -40,
+    "bottom": -16,
+    "height": 24,
+    "onScreen": false
+   },
+   "title": {
+    "top": 30,
+    "bottom": 80,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 444,
+    "bottom": 492,
+    "height": 48,
+    "onScreen": false
+   },
+   "save": {
+    "top": 444,
+    "bottom": 492,
+    "height": 48,
+    "onScreen": false,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-393x450-kbd-inset34.png",
+   "sha": "e603d32414e3"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-393x450-kbd-inset34.png",
+   "sha": "c8492318bb18"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-393x450-kbd-inset34.png",
+   "sha": "8a33fae37c36"
+  },
+  "wheel": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "atTop": {
+    "innerHeight": 450,
+    "visual": {
+     "top": 0,
+     "height": 450
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 450,
+     "height": 450,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 517,
+     "clientHeight": 450
+    },
+    "panel": {
+     "top": -67,
+     "bottom": 517,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -42,
+     "bottom": -14,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -40,
+     "bottom": -16,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 30,
+     "bottom": 80,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 450,
+    "visual": {
+     "top": 0,
+     "height": 450
+    },
+    "scrollY": 338,
+    "overlay": {
+     "top": 0,
+     "bottom": 450,
+     "height": 450,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 517,
+     "clientHeight": 450
+    },
+    "panel": {
+     "top": -67,
+     "bottom": 517,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -42,
+     "bottom": -14,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -40,
+     "bottom": -16,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 30,
+     "bottom": 80,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "afterUp": {
+    "innerHeight": 450,
+    "visual": {
+     "top": 0,
+     "height": 450
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 450,
+     "height": 450,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 517,
+     "clientHeight": 450
+    },
+    "panel": {
+     "top": -67,
+     "bottom": 517,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -42,
+     "bottom": -14,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -40,
+     "bottom": -16,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 30,
+     "bottom": 80,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 450,
+    "visual": {
+     "top": 0,
+     "height": 450
+    },
+    "scrollY": 338,
+    "overlay": {
+     "top": 0,
+     "bottom": 450,
+     "height": 450,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 517,
+     "clientHeight": 450
+    },
+    "panel": {
+     "top": -67,
+     "bottom": 517,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -42,
+     "bottom": -14,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -40,
+     "bottom": -16,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 30,
+     "bottom": 80,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 444,
+     "bottom": 492,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": -40,
+     "bottom": -16,
+     "onScreen": false
+    },
+    {
+     "what": "input text",
+     "top": 30,
+     "bottom": 80,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 120,
+     "bottom": 172,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 120,
+     "bottom": 172,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 212,
+     "bottom": 258,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 298,
+     "bottom": 330,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 298,
+     "bottom": 330,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 298,
+     "bottom": 330,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 298,
+     "bottom": 330,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 370,
+     "bottom": 420,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 444,
+     "bottom": 492,
+     "onScreen": false
+    },
+    {
+     "what": "Add Deadline",
+     "top": 444,
+     "bottom": 492,
+     "onScreen": false
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": false
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-393x450-kbd-inset34.png",
+   "sha": "54ae1b591fbc"
+  },
+  "save": {
+   "onScreen": false,
+   "disabled": false
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 450,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 450,
+   "lastControlBottomAfterScroll": 426,
+   "innerHeight": 450
+  },
+  "editProfile": {
+   "top": 22.5,
+   "bottom": 427.5,
+   "height": 405,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 405,
+   "saveAfterScroll": {
+    "top": 347.5,
+    "bottom": 395.5
+   },
+   "innerHeight": 450
+  },
+  "blocked": [],
+  "writes": 11
+ },
+ {
+  "label": "main",
+  "tag": "393x852-inset34",
+  "width": 393,
+  "height": 852,
+  "safeBottom": 34,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 852,
+   "visual": {
+    "top": 0,
+    "height": 852
+   },
+   "scrollY": 0,
+   "overlay": {
+    "top": 0,
+    "bottom": 852,
+    "height": 852,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 852,
+    "clientHeight": 852
+   },
+   "panel": {
+    "top": 134,
+    "bottom": 718,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": 159,
+    "bottom": 187,
+    "height": 28,
+    "onScreen": true
+   },
+   "close": {
+    "top": 161,
+    "bottom": 185,
+    "height": 24,
+    "onScreen": true
+   },
+   "title": {
+    "top": 231,
+    "bottom": 281,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 645,
+    "bottom": 693,
+    "height": 48,
+    "onScreen": true
+   },
+   "save": {
+    "top": 645,
+    "bottom": 693,
+    "height": 48,
+    "onScreen": true,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-393x852-inset34.png",
+   "sha": "aeda8944d85e"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "wheel": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "atTop": {
+    "innerHeight": 852,
+    "visual": {
+     "top": 0,
+     "height": 852
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 852,
+     "height": 852,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 852,
+     "clientHeight": 852
+    },
+    "panel": {
+     "top": 134,
+     "bottom": 718,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 159,
+     "bottom": 187,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 161,
+     "bottom": 185,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 231,
+     "bottom": 281,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 852,
+    "visual": {
+     "top": 0,
+     "height": 852
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 852,
+     "height": 852,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 852,
+     "clientHeight": 852
+    },
+    "panel": {
+     "top": 134,
+     "bottom": 718,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 159,
+     "bottom": 187,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 161,
+     "bottom": 185,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 231,
+     "bottom": 281,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "afterUp": {
+    "innerHeight": 852,
+    "visual": {
+     "top": 0,
+     "height": 852
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 852,
+     "height": 852,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 852,
+     "clientHeight": 852
+    },
+    "panel": {
+     "top": 134,
+     "bottom": 718,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 159,
+     "bottom": 187,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 161,
+     "bottom": 185,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 231,
+     "bottom": 281,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 852,
+    "visual": {
+     "top": 0,
+     "height": 852
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 852,
+     "height": 852,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 852,
+     "clientHeight": 852
+    },
+    "panel": {
+     "top": 134,
+     "bottom": 718,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 159,
+     "bottom": 187,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 161,
+     "bottom": 185,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 231,
+     "bottom": 281,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 645,
+     "bottom": 693,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": 161,
+     "bottom": 185,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 231,
+     "bottom": 281,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 321,
+     "bottom": 373,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 321,
+     "bottom": 373,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 413,
+     "bottom": 459,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 499,
+     "bottom": 531,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 499,
+     "bottom": 531,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 499,
+     "bottom": 531,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 499,
+     "bottom": 531,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 571,
+     "bottom": 621,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 645,
+     "bottom": 693,
+     "onScreen": true
+    },
+    {
+     "what": "Add Deadline",
+     "top": 645,
+     "bottom": 693,
+     "onScreen": true
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": true
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-393x852-inset34.png",
+   "sha": "1ddc1cf5e817"
+  },
+  "save": {
+   "onScreen": true,
+   "disabled": false,
+   "sheetClosed": true,
+   "listed": 1
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 852,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 852,
+   "lastControlBottomAfterScroll": 828,
+   "innerHeight": 852
+  },
+  "editProfile": {
+   "top": 42.6,
+   "bottom": 809.4,
+   "height": 766.8,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 767,
+   "saveAfterScroll": {
+    "top": 729.6,
+    "bottom": 777.6
+   },
+   "innerHeight": 852
+  },
+  "blocked": [],
+  "writes": 12
+ },
+ {
+  "label": "main",
+  "tag": "1280x800",
+  "width": 1280,
+  "height": 800,
+  "safeBottom": 0,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 800,
+   "visual": {
+    "top": 0,
+    "height": 800
+   },
+   "scrollY": 0,
+   "overlay": {
+    "top": 0,
+    "bottom": 800,
+    "height": 800,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 800,
+    "clientHeight": 800
+   },
+   "panel": {
+    "top": 108,
+    "bottom": 692,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": 133,
+    "bottom": 161,
+    "height": 28,
+    "onScreen": true
+   },
+   "close": {
+    "top": 135,
+    "bottom": 159,
+    "height": 24,
+    "onScreen": true
+   },
+   "title": {
+    "top": 205,
+    "bottom": 255,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 619,
+    "bottom": 667,
+    "height": 48,
+    "onScreen": true
+   },
+   "save": {
+    "top": 619,
+    "bottom": 667,
+    "height": 48,
+    "onScreen": true,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-1280x800.png",
+   "sha": "859cd7175deb"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "wheel": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "atTop": {
+    "innerHeight": 800,
+    "visual": {
+     "top": 0,
+     "height": 800
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 800,
+     "height": 800,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 800,
+     "clientHeight": 800
+    },
+    "panel": {
+     "top": 108,
+     "bottom": 692,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 133,
+     "bottom": 161,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 135,
+     "bottom": 159,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 205,
+     "bottom": 255,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 619,
+     "bottom": 667,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 619,
+     "bottom": 667,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 800,
+    "visual": {
+     "top": 0,
+     "height": 800
+    },
+    "scrollY": 58,
+    "overlay": {
+     "top": 0,
+     "bottom": 800,
+     "height": 800,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 800,
+     "clientHeight": 800
+    },
+    "panel": {
+     "top": 108,
+     "bottom": 692,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 133,
+     "bottom": 161,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 135,
+     "bottom": 159,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 205,
+     "bottom": 255,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 619,
+     "bottom": 667,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 619,
+     "bottom": 667,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": 135,
+     "bottom": 159,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 205,
+     "bottom": 255,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 295,
+     "bottom": 347,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 295,
+     "bottom": 347,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 387,
+     "bottom": 433,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 473,
+     "bottom": 505,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 473,
+     "bottom": 505,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 473,
+     "bottom": 505,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 473,
+     "bottom": 505,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 545,
+     "bottom": 595,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 619,
+     "bottom": 667,
+     "onScreen": true
+    },
+    {
+     "what": "Add Deadline",
+     "top": 619,
+     "bottom": 667,
+     "onScreen": true
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": true
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-1280x800.png",
+   "sha": "34d8bfc83f87"
+  },
+  "save": {
+   "onScreen": true,
+   "disabled": false,
+   "sheetClosed": true,
+   "listed": 1
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 800,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 800,
+   "lastControlBottomAfterScroll": 776,
+   "innerHeight": 800
+  },
+  "editProfile": {
+   "top": 40,
+   "bottom": 760,
+   "height": 720,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 720,
+   "saveAfterScroll": {
+    "top": 680,
+    "bottom": 728
+   },
+   "innerHeight": 800
+  },
+  "blocked": [],
+  "writes": 12
+ },
+ {
+  "label": "main",
+  "tag": "1280x500",
+  "width": 1280,
+  "height": 500,
+  "safeBottom": 0,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 500,
+   "visual": {
+    "top": 0,
+    "height": 500
+   },
+   "scrollY": 316,
+   "overlay": {
+    "top": 0,
+    "bottom": 500,
+    "height": 500,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 542,
+    "clientHeight": 500
+   },
+   "panel": {
+    "top": -42,
+    "bottom": 542,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": -17,
+    "bottom": 11,
+    "height": 28,
+    "onScreen": false
+   },
+   "close": {
+    "top": -15,
+    "bottom": 9,
+    "height": 24,
+    "onScreen": false
+   },
+   "title": {
+    "top": 55,
+    "bottom": 105,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 469,
+    "bottom": 517,
+    "height": 48,
+    "onScreen": false
+   },
+   "save": {
+    "top": 469,
+    "bottom": 517,
+    "height": 48,
+    "onScreen": false,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-1280x500.png",
+   "sha": "160427405a35"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-1280x500.png",
+   "sha": "9253a5054a1f"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-1280x500.png",
+   "sha": "04deb7082ba0"
+  },
+  "wheel": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "atTop": {
+    "innerHeight": 500,
+    "visual": {
+     "top": 0,
+     "height": 500
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 500,
+     "height": 500,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 542,
+     "clientHeight": 500
+    },
+    "panel": {
+     "top": -42,
+     "bottom": 542,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -17,
+     "bottom": 11,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -15,
+     "bottom": 9,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 55,
+     "bottom": 105,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 469,
+     "bottom": 517,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 469,
+     "bottom": 517,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 500,
+    "visual": {
+     "top": 0,
+     "height": 500
+    },
+    "scrollY": 358,
+    "overlay": {
+     "top": 0,
+     "bottom": 500,
+     "height": 500,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 542,
+     "clientHeight": 500
+    },
+    "panel": {
+     "top": -42,
+     "bottom": 542,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -17,
+     "bottom": 11,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -15,
+     "bottom": 9,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 55,
+     "bottom": 105,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 469,
+     "bottom": 517,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 469,
+     "bottom": 517,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": -15,
+     "bottom": 9,
+     "onScreen": false
+    },
+    {
+     "what": "input text",
+     "top": 55,
+     "bottom": 105,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 145,
+     "bottom": 197,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 145,
+     "bottom": 197,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 237,
+     "bottom": 283,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 323,
+     "bottom": 355,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 323,
+     "bottom": 355,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 323,
+     "bottom": 355,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 323,
+     "bottom": 355,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 395,
+     "bottom": 445,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 469,
+     "bottom": 517,
+     "onScreen": false
+    },
+    {
+     "what": "Add Deadline",
+     "top": 469,
+     "bottom": 517,
+     "onScreen": false
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": false
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-1280x500.png",
+   "sha": "fd8842cad7cf"
+  },
+  "save": {
+   "onScreen": false,
+   "disabled": false
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 500,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 500,
+   "lastControlBottomAfterScroll": 476,
+   "innerHeight": 500
+  },
+  "editProfile": {
+   "top": 25,
+   "bottom": 475,
+   "height": 450,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 450,
+   "saveAfterScroll": {
+    "top": 395,
+    "bottom": 443
+   },
+   "innerHeight": 500
+  },
+  "blocked": [],
+  "writes": 11
+ },
+ {
+  "label": "main",
+  "tag": "375x548",
+  "width": 375,
+  "height": 548,
+  "safeBottom": 0,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 548,
+   "visual": {
+    "top": 0,
+    "height": 548
+   },
+   "scrollY": 0,
+   "overlay": {
+    "top": 0,
+    "bottom": 548,
+    "height": 548,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 566,
+    "clientHeight": 548
+   },
+   "panel": {
+    "top": -18,
+    "bottom": 566,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": 7,
+    "bottom": 35,
+    "height": 28,
+    "onScreen": true
+   },
+   "close": {
+    "top": 9,
+    "bottom": 33,
+    "height": 24,
+    "onScreen": true
+   },
+   "title": {
+    "top": 79,
+    "bottom": 129,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 493,
+    "bottom": 541,
+    "height": 48,
+    "onScreen": true
+   },
+   "save": {
+    "top": 493,
+    "bottom": 541,
+    "height": 48,
+    "onScreen": true,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-375x548.png",
+   "sha": "2c59670f0615"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-375x548.png",
+   "sha": "2720afc02b1f"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-375x548.png",
+   "sha": "6201cd6a696a"
+  },
+  "wheel": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "atTop": {
+    "innerHeight": 548,
+    "visual": {
+     "top": 0,
+     "height": 548
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 548,
+     "height": 548,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 566,
+     "clientHeight": 548
+    },
+    "panel": {
+     "top": -18,
+     "bottom": 566,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 7,
+     "bottom": 35,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 9,
+     "bottom": 33,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 79,
+     "bottom": 129,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 548,
+    "visual": {
+     "top": 0,
+     "height": 548
+    },
+    "scrollY": 240,
+    "overlay": {
+     "top": 0,
+     "bottom": 548,
+     "height": 548,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 566,
+     "clientHeight": 548
+    },
+    "panel": {
+     "top": -18,
+     "bottom": 566,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 7,
+     "bottom": 35,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 9,
+     "bottom": 33,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 79,
+     "bottom": 129,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": true,
+   "saveSeen": true,
+   "afterUp": {
+    "innerHeight": 548,
+    "visual": {
+     "top": 0,
+     "height": 548
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 548,
+     "height": 548,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 566,
+     "clientHeight": 548
+    },
+    "panel": {
+     "top": -18,
+     "bottom": 566,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 7,
+     "bottom": 35,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 9,
+     "bottom": 33,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 79,
+     "bottom": 129,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 548,
+    "visual": {
+     "top": 0,
+     "height": 548
+    },
+    "scrollY": 240,
+    "overlay": {
+     "top": 0,
+     "bottom": 548,
+     "height": 548,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 566,
+     "clientHeight": 548
+    },
+    "panel": {
+     "top": -18,
+     "bottom": 566,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": 7,
+     "bottom": 35,
+     "height": 28,
+     "onScreen": true
+    },
+    "close": {
+     "top": 9,
+     "bottom": 33,
+     "height": 24,
+     "onScreen": true
+    },
+    "title": {
+     "top": 79,
+     "bottom": 129,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true
+    },
+    "save": {
+     "top": 493,
+     "bottom": 541,
+     "height": 48,
+     "onScreen": true,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": 9,
+     "bottom": 33,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 79,
+     "bottom": 129,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 169,
+     "bottom": 221,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 169,
+     "bottom": 221,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 261,
+     "bottom": 307,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 347,
+     "bottom": 379,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 347,
+     "bottom": 379,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 347,
+     "bottom": 379,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 347,
+     "bottom": 379,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 419,
+     "bottom": 469,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 493,
+     "bottom": 541,
+     "onScreen": true
+    },
+    {
+     "what": "Add Deadline",
+     "top": 493,
+     "bottom": 541,
+     "onScreen": true
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": true
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-375x548.png",
+   "sha": "247aa2e8e58c"
+  },
+  "save": {
+   "onScreen": true,
+   "disabled": false,
+   "sheetClosed": true,
+   "listed": 1
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 548,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 548,
+   "lastControlBottomAfterScroll": 524,
+   "innerHeight": 548
+  },
+  "editProfile": {
+   "top": 27.4,
+   "bottom": 520.6,
+   "height": 493.2,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 493,
+   "saveAfterScroll": {
+    "top": 440.4,
+    "bottom": 488.4
+   },
+   "innerHeight": 548
+  },
+  "blocked": [],
+  "writes": 12
+ },
+ {
+  "label": "main",
+  "tag": "852x393-landscape",
+  "width": 852,
+  "height": 393,
+  "safeBottom": 0,
+  "errors": [
+   "Unexpected token '}'"
+  ],
+  "opened": {
+   "innerHeight": 393,
+   "visual": {
+    "top": 0,
+    "height": 393
+   },
+   "scrollY": 228,
+   "overlay": {
+    "top": 0,
+    "bottom": 393,
+    "height": 393,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 489,
+    "clientHeight": 393
+   },
+   "panel": {
+    "top": -95.5,
+    "bottom": 488.5,
+    "height": 584,
+    "overflowY": "visible",
+    "scrollTop": 0,
+    "scrollHeight": 582,
+    "clientHeight": 582
+   },
+   "heading": {
+    "top": -70.5,
+    "bottom": -42.5,
+    "height": 28,
+    "onScreen": false
+   },
+   "close": {
+    "top": -68.5,
+    "bottom": -44.5,
+    "height": 24,
+    "onScreen": false
+   },
+   "title": {
+    "top": 1.5,
+    "bottom": 51.5,
+    "height": 50,
+    "onScreen": true
+   },
+   "cancel": {
+    "top": 415.5,
+    "bottom": 463.5,
+    "height": 48,
+    "onScreen": false
+   },
+   "save": {
+    "top": 415.5,
+    "bottom": 463.5,
+    "height": 48,
+    "onScreen": false,
+    "disabled": true
+   }
+  },
+  "shotOpened": {
+   "file": "main-sheet-852x393-landscape.png",
+   "sha": "578c32f3dc8c"
+  },
+  "axe": {
+   "button-name": 2,
+   "color-contrast": 3,
+   "label": 2,
+   "select-name": 1
+  },
+  "shotTop": {
+   "file": "main-sheet-wheel-top-852x393-landscape.png",
+   "sha": "0cb9de4e0642"
+  },
+  "shotEnd": {
+   "file": "main-sheet-wheel-end-852x393-landscape.png",
+   "sha": "347902b27350"
+  },
+  "wheel": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "atTop": {
+    "innerHeight": 393,
+    "visual": {
+     "top": 0,
+     "height": 393
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 393,
+     "height": 393,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 489,
+     "clientHeight": 393
+    },
+    "panel": {
+     "top": -95.5,
+     "bottom": 488.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -70.5,
+     "bottom": -42.5,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -68.5,
+     "bottom": -44.5,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 1.5,
+     "bottom": 51.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "atEnd": {
+    "innerHeight": 393,
+    "visual": {
+     "top": 0,
+     "height": 393
+    },
+    "scrollY": 465,
+    "overlay": {
+     "top": 0,
+     "bottom": 393,
+     "height": 393,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 489,
+     "clientHeight": 393
+    },
+    "panel": {
+     "top": -95.5,
+     "bottom": 488.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -70.5,
+     "bottom": -42.5,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -68.5,
+     "bottom": -44.5,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 1.5,
+     "bottom": 51.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "swipe": {
+   "headingSeen": false,
+   "saveSeen": false,
+   "afterUp": {
+    "innerHeight": 393,
+    "visual": {
+     "top": 0,
+     "height": 393
+    },
+    "scrollY": 0,
+    "overlay": {
+     "top": 0,
+     "bottom": 393,
+     "height": 393,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 489,
+     "clientHeight": 393
+    },
+    "panel": {
+     "top": -95.5,
+     "bottom": 488.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -70.5,
+     "bottom": -42.5,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -68.5,
+     "bottom": -44.5,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 1.5,
+     "bottom": 51.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   },
+   "afterDown": {
+    "innerHeight": 393,
+    "visual": {
+     "top": 0,
+     "height": 393
+    },
+    "scrollY": 465,
+    "overlay": {
+     "top": 0,
+     "bottom": 393,
+     "height": 393,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 489,
+     "clientHeight": 393
+    },
+    "panel": {
+     "top": -95.5,
+     "bottom": 488.5,
+     "height": 584,
+     "overflowY": "visible",
+     "scrollTop": 0,
+     "scrollHeight": 582,
+     "clientHeight": 582
+    },
+    "heading": {
+     "top": -70.5,
+     "bottom": -42.5,
+     "height": 28,
+     "onScreen": false
+    },
+    "close": {
+     "top": -68.5,
+     "bottom": -44.5,
+     "height": 24,
+     "onScreen": false
+    },
+    "title": {
+     "top": 1.5,
+     "bottom": 51.5,
+     "height": 50,
+     "onScreen": true
+    },
+    "cancel": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false
+    },
+    "save": {
+     "top": 415.5,
+     "bottom": 463.5,
+     "height": 48,
+     "onScreen": false,
+     "disabled": true
+    }
+   }
+  },
+  "keyboard": {
+   "tabsToEnter": 2,
+   "steps": [
+    {
+     "what": "x button",
+     "top": -68.5,
+     "bottom": -44.5,
+     "onScreen": false
+    },
+    {
+     "what": "input text",
+     "top": 1.5,
+     "bottom": 51.5,
+     "onScreen": true
+    },
+    {
+     "what": "input date",
+     "top": 91.5,
+     "bottom": 143.5,
+     "onScreen": true
+    },
+    {
+     "what": "input time",
+     "top": 91.5,
+     "bottom": 143.5,
+     "onScreen": true
+    },
+    {
+     "what": "select",
+     "top": 183.5,
+     "bottom": 229.5,
+     "onScreen": true
+    },
+    {
+     "what": "📄 HW",
+     "top": 269.5,
+     "bottom": 301.5,
+     "onScreen": true
+    },
+    {
+     "what": "📝 Exam",
+     "top": 269.5,
+     "bottom": 301.5,
+     "onScreen": true
+    },
+    {
+     "what": "💻 Proj",
+     "top": 269.5,
+     "bottom": 301.5,
+     "onScreen": true
+    },
+    {
+     "what": "❓ Quiz",
+     "top": 269.5,
+     "bottom": 301.5,
+     "onScreen": true
+    },
+    {
+     "what": "input text",
+     "top": 341.5,
+     "bottom": 391.5,
+     "onScreen": true
+    },
+    {
+     "what": "Cancel",
+     "top": 415.5,
+     "bottom": 463.5,
+     "onScreen": false
+    },
+    {
+     "what": "Add Deadline",
+     "top": 415.5,
+     "bottom": 463.5,
+     "onScreen": false
+    }
+   ],
+   "reachedSave": true,
+   "saveOnScreenWhenFocused": false
+  },
+  "keyboardShot": {
+   "file": "main-sheet-tab-to-save-852x393-landscape.png",
+   "sha": "ee8414e6d011"
+  },
+  "save": {
+   "onScreen": false,
+   "disabled": false
+  },
+  "menu": {
+   "top": 0,
+   "bottom": 393,
+   "overflowY": "auto",
+   "scrollHeight": 1364,
+   "clientHeight": 393,
+   "lastControlBottomAfterScroll": 369,
+   "innerHeight": 393
+  },
+  "editProfile": {
+   "top": 19.7,
+   "bottom": 373.3,
+   "height": 353.7,
+   "overflowY": "auto",
+   "scrollHeight": 784,
+   "clientHeight": 354,
+   "saveAfterScroll": {
+    "top": 293.7,
+    "bottom": 341.7
+   },
+   "innerHeight": 393
+  },
+  "blocked": [],
+  "writes": 11
+ }
+]
